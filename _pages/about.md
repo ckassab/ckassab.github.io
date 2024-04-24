@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm currently a PhD student in the Dynamic Robot Systems Groups at the Oxford Robotics Institute, supervised by [Prof. Maurice Fallon](https://ori.ox.ac.uk/people/maurice-fallon/). I'm interested in visual-language models for robot perception and navigation.
+Hi, I'm currently a PhD student in the Dynamic Robot Systems Group at the Oxford Robotics Institute, supervised by [Prof. Maurice Fallon](https://ori.ox.ac.uk/people/maurice-fallon/). I'm interested in visual-language models for robot perception and navigation.
 
 Prior to my DPhil, I finished my undergraduate in Biomedical Engineering at Imperial College London. My master's thesis looked at using surface electromyography (EMG) as a control signal for lower limb prosthetics, supervised by [Prof. Anthony Bull](https://www.imperial.ac.uk/people/a.bull).
 

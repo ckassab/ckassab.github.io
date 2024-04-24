@@ -6,6 +6,16 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MW7XYD3DWJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MW7XYD3DWJ');
+</script>
+
 
 Hi, I'm currently a PhD student in the Dynamic Robot Systems Group at the Oxford Robotics Institute, supervised by [Prof. Maurice Fallon](https://ori.ox.ac.uk/people/maurice-fallon/). I'm interested in visual-language models for robot perception and navigation.
 

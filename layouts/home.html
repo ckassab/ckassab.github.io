@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{ $p := .Params }}
+<div class="grid lg:grid-cols-2 gap-4">
+	<div class="not-prose flex cursor-default flex-col space-y-4 rounded-lg border border-white p-4">
+		<img src="{{ or $p.portraitImage "/portrait.png" }}" alt="Portrait" class="w-full h-auto">
+		<div style="text-align: center;">
+			{{ with $p.introTitle }}<strong>{{ . }}</strong>{{ end }}
+			{{ with $p.introBody }}{{ . | markdownify }}{{ end }}
+		</div>
+	</div>
+	<div class="grid lg:grid-rows-2 gap-4">
+		<div class="not-prose flex cursor-default flex-col space-y-2 rounded-lg border border-white p-6">
+			<img src="{{ or $p.statusImage "/status.png" }}" alt="Status" class="self-start">
+			{{ with $p.statusText }}<div>{{ . | markdownify }}</div>{{ end }}
+		</div>
+		<div class="not-prose flex cursor-default flex-col space-y-2 rounded-lg border border-white p-6">
+			<strong>contact</strong>
+			{{ with $p.contactScholar }}<div>◈ <a href="{{ . }}">google scholar</a></div>{{ end }}
+			{{ with $p.contactEmail }}<div>✉ <a href="mailto:{{ . }}">{{ . }}</a></div>{{ end }}
+			{{ with $p.contactGithub }}<div>⌥ <a href="https://github.com/{{ . }}">github/{{ . }}</a></div>{{ end }}
+			{{ with $p.contactLinkedin }}<div>⌘ <a href="https://linkedin.com/in/{{ . }}">linkedin</a></div>{{ end }}
+			{{ with $p.contactTwitter }}<div>✦ <a href="https://twitter.com/{{ . }}">@{{ . }}</a></div>{{ end }}
+		</div>
+	</div>
+</div>
+{{ .Content }}
+{{ end }}

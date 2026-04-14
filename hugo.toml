@@ -1,0 +1,38 @@
+baseURL = 'https://ckassab.github.io/'
+languageCode = 'en-us'
+title = 'Christina Kassab'
+theme = 'digio-theme'
+
+[menu]
+  [[menu.main]]
+    name = 'home'
+    pageRef = '/'
+    weight = 1
+  [[menu.main]]
+    name = 'news'
+    pageRef = '/news'
+    weight = 2
+  [[menu.main]]
+    name = 'publications'
+    pageRef = '/write'
+    weight = 3
+[[menu.main]]
+    name = 'me'
+    pageRef = '/me'
+    weight = 4
+  [[menu.main]]
+    name = 'cv'
+    pageRef = '/cv'
+    weight = 5
+
+ignoreFiles = [
+  "themes/digio-theme/content/write/test\\.md",
+  "themes/digio-theme/content/write/test2\\.md",
+  "themes/digio-theme/content/open-source/test3\\.md",
+  "themes/digio-theme/content/open-source/test4\\.md",
+]
+
+[module]
+  [module.hugoVersion]
+    min = "0.146.0"
+    extended = false

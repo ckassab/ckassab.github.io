@@ -51,7 +51,7 @@ Teaching Assistant — Lead TA of a Python course on fundamental concepts of goo
 
 Christina Kassab, Sacha Morin, Martin Buchner, Matias Mattamala, Kumaraditya Gupta, Abhinav Valada, Liam Paull, Maurice Fallon, "OpenLex3D: A New Evaluation Benchmark for Open-Vocabulary 3D Scene Representations," NeurIPS, 2025
 
-Christina Kassab, Matias Mattamala, Sacha Morin, Martin Buchner, Abhinav Valada, Liam Paull, Maurice Fallon, "The Bare Necessities: Designing Simple, Effective, Open-Vocabulary Scene Graphs," arXiv, 2025
+Christina Kassab, Matias Mattamala, Sacha Morin, Martin Buchner, Abhinav Valada, Liam Paull, Maurice Fallon, "The Bare Necessities: Designing Simple, Effective, Open-Vocabulary Scene Graphs," NeurIPS, 2025
 
 Christina Kassab, Matias Mattamala, Lintong Zhang, Maurice Fallon, "Language-EXtended Indoor SLAM (LEXIS): A Versatile System for Real-time Visual Scene Understanding," ICRA, 2024
 

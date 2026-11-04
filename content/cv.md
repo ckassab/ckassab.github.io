@@ -4,9 +4,16 @@ title = "cv"
 
 [download as PDF](/cv_qut.pdf)
 
+## current position
+
+**TU Darmstadt** — *2026–present*
+Postdoctoral Researcher — PEARL lab under Prof. Georgia Chalvatzaki
+
+---
+
 ## education
 
-**University of Oxford** — *Current*
+**University of Oxford** — *2022–2026*
 DPhil in Engineering Science
 Supervisor: Prof Maurice Fallon
 Thesis: A Unified Approach to Semantic and Geometric Mapping
@@ -49,6 +56,8 @@ Teaching Assistant — Lead TA of a Python course on fundamental concepts of goo
 
 ## publications
 
+Christina Kassab, Hyeonjae Gil, Matias Mattamala, Ayoung Kim, Maurice Fallon, "LEXI-SG: Monocular 3D Scene Graph Mapping with Room-Guided Feed-Forward Reconstruction," RA-L, 2026
+
 Christina Kassab, Sacha Morin, Martin Buchner, Matias Mattamala, Kumaraditya Gupta, Abhinav Valada, Liam Paull, Maurice Fallon, "OpenLex3D: A New Evaluation Benchmark for Open-Vocabulary 3D Scene Representations," NeurIPS, 2025
 
 Christina Kassab, Matias Mattamala, Sacha Morin, Martin Buchner, Abhinav Valada, Liam Paull, Maurice Fallon, "The Bare Necessities: Designing Simple, Effective, Open-Vocabulary Scene Graphs," NeurIPS, 2025
@@ -80,6 +89,8 @@ Device Access Prize for Best Bioengineering Undergraduate Poster Finalist — Bi
 ---
 
 ## professional activities
+
+**Associate Editor** — ICRA 2027 (Robot Learning)
 
 **Reviewing** — RA-L, ICRA, IROS, BMVC, ICCV, CVPR
 
